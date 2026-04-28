@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Chat</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="page">
+        <header class="topbar">
+            <div class="brand">
+                <div class="logo">LexoraAI: Retrieval-Augmented Video Question Answering System</div>
+                <div class="brand-text">
+                    <div class="title">RAG Chat</div>
+                    <div class="subtitle">Ask questions about your processed videos</div>
+                </div>
+            </div>
+
+            <form method="POST" class="clear-form">
+                <input type="hidden" name="action" value="clear">
+                <button type="submit" class="btn btn-ghost">Clear chat</button>
+            </form>
+        </header>
+
+        <main class="chat-shell">
+            <aside class="sidebar">
+                <div class="sidebar-title">📚 Videos</div>
+                <div class="video-list" id="videoList">
+                    {% if videos and videos|length > 0 %}
+                        {% for video in videos %}
+                            <button type="button" class="video-item" data-video-name="{{ video }}">{{ video }}</button>
+                        {% endfor %}
+                    {% else %}
+                        <div class="video-empty">No videos found in the videos folder.</div>
+                    {% endif %}
+                </div>
+            </aside>
+
+            <section class="chat-panel">
+                <div class="chat-header">💬 Chat</div>
+                <section class="chat">
+                    {% if chat and chat|length > 0 %}
+                        {% for msg in chat %}
+                            <div class="bubble-row user">
+                                <div class="bubble">
+                                    <div class="bubble-meta">You</div>
+                                    <div class="bubble-text">{{ msg.question }}</div>
+                                </div>
+                            </div>
+                            <div class="bubble-row bot">
+                                <div class="bubble">
+                                    <div class="bubble-meta">Assistant</div>
+                                    <div class="bubble-text preserve-space">{{ msg.answer }}</div>
+                                </div>
+                            </div>
+                        {% endfor %}
+                    {% else %}
+                        <div class="empty">
+                            <div class="empty-title">Start chatting</div>
+                            <div class="empty-subtitle">Try: “Where PHP is taught?”</div>
+                        </div>
+                    {% endif %}
+                </section>
+
+                <section class="composer">
+                    {% if question_error %}
+                        <div class="alert error preserve-space">{{ question_error }}</div>
+                    {% endif %}
+
+                    <form method="POST" class="composer-form" id="chatForm">
+                        <input type="hidden" name="action" value="ask">
+                        <div class="composer-row">
+                            <input
+                                class="composer-input"
+                                id="question"
+                                name="question"
+                                type="text"
+                                autocomplete="off"
+                                placeholder='Ask a question… (e.g. "Where PHP is taught?")'
+                                value="{{ current_question }}"
+                                autofocus
+                            >
+                            <button type="submit" class="btn btn-primary send-btn">Send</button>
+                        </div>
+                    </form>
+                    <div class="loading-indicator" id="loadingIndicator" aria-live="polite">
+                        Processing... Please wait ⏳
+                    </div>
+                </section>
+            </section>
+        </main>
+    </div>
+
+    <script>
+      (function () {
+        const chat = document.querySelector('.chat');
+        if (chat) chat.scrollTop = chat.scrollHeight;
+        const chatForm = document.querySelector('#chatForm');
+        const loadingIndicator = document.querySelector('#loadingIndicator');
+        if (chatForm && loadingIndicator) {
+          chatForm.addEventListener('submit', function () {
+            loadingIndicator.classList.add('active');
+          });
+        }
+
+        const videoItems = document.querySelectorAll('.video-item');
+        videoItems.forEach((item) => {
+          item.addEventListener('click', function () {
+            videoItems.forEach((video) => video.classList.remove('active'));
+            this.classList.add('active');
+          });
+        });
+      })();
+    </script>
+</body>
+</html>

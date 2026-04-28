@@ -1,0 +1,16 @@
+I am teaching web development course.
+Here are video subtitle chunks containing video title, video number, start time in seconds, end time in seconds, the text as that time:
+
+[{"title":"HTML Tutorial Lists and Tables  Web Development Tutorials","number":"2","start":315.0,"end":317.0,"text":" how to make table"},{"title":"HTML Tutorial Lists and Tables  Web Development Tutorials","number":"2","start":333.0,"end":335.0,"text":" inside table"},{"title":"HTML Tutorial Lists and Tables  Web Development Tutorials","number":"2","start":299.0,"end":301.0,"text":" table what is table"}]
+
+--------------------------------------------------
+
+"where is table taught in this course?"
+
+User asked this question related to the video chunks,
+you have to answer in a human way (dont mention the above format, its just for you)
+where and how much content is taught in which video
+(in which video and what timestamp)
+and guide the user to go to that particular video.
+
+If user asks unrelated question, tell him that you can only answer questions related to the course

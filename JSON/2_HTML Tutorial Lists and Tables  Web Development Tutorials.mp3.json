@@ -1,0 +1,2006 @@
+{
+    "chunks": [{
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 0.0,
+            "end": 4.0,
+            "text": " so guys now we will move forward"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 4.0,
+            "end": 10.0,
+            "text": " and we will talk about links, list and tables"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 10.0,
+            "end": 12.0,
+            "text": " so what i am going to do here"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 12.0,
+            "end": 15.0,
+            "text": " i will create a new file"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 15.0,
+            "end": 17.0,
+            "text": " tude7.html"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 17.0,
+            "end": 19.0,
+            "text": " and let's put a boilerplate"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 19.0,
+            "end": 21.0,
+            "text": " very fast"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 21.0,
+            "end": 23.0,
+            "text": " and here i will write"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 23.0,
+            "end": 25.0,
+            "text": " tables and lists"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 25.0,
+            "end": 27.0,
+            "text": " so let's start with list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 27.0,
+            "end": 30.0,
+            "text": " and here i will tell you what is a list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 30.0,
+            "end": 32.0,
+            "text": " first of all i will dispose the port"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 32.0,
+            "end": 34.0,
+            "text": " and run the live server"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 34.0,
+            "end": 36.0,
+            "text": " and open my file"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 36.0,
+            "end": 38.0,
+            "text": " as you can see"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 38.0,
+            "end": 40.0,
+            "text": " i will close the old one"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 40.0,
+            "end": 44.0,
+            "text": " and here we will talk about list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 44.0,
+            "end": 46.0,
+            "text": " if i write ul here"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 46.0,
+            "end": 50.0,
+            "text": " and then i will write li in it"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 50.0,
+            "end": 51.0,
+            "text": " and here i will write"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 51.0,
+            "end": 54.0,
+            "text": " this is first item of my unordered list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 54.0,
+            "end": 62.0,
+            "text": " and here i will make it 3rd"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 62.0,
+            "end": 64.0,
+            "text": " and here i will make it 3rd"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 64.0,
+            "end": 68.0,
+            "text": " and here i will replicate it"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 68.0,
+            "end": 70.0,
+            "text": " and here i will write ul"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 70.0,
+            "end": 74.0,
+            "text": " and here i will write ordered list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 74.0,
+            "end": 76.0,
+            "text": " so according to me"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 76.0,
+            "end": 77.0,
+            "text": " there is no need to explain"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 77.0,
+            "end": 79.0,
+            "text": " you can understand it yourself"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 79.0,
+            "end": 80.0,
+            "text": " so what is ordered list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 80.0,
+            "end": 81.0,
+            "text": " there are two types of list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 81.0,
+            "end": 83.0,
+            "text": " ordered list and unordered list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 83.0,
+            "end": 84.0,
+            "text": " in html"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 84.0,
+            "end": 86.0,
+            "text": " ordered list looks like this"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 86.0,
+            "end": 88.0,
+            "text": " as you can see"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 88.0,
+            "end": 90.0,
+            "text": " numbers are coming 1,2,3"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 90.0,
+            "end": 92.0,
+            "text": " and here in unordered list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 92.0,
+            "end": 94.0,
+            "text": " you can see bullets"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 94.0,
+            "end": 96.0,
+            "text": " so if i write ul and ul"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 96.0,
+            "end": 98.0,
+            "text": " attributes here"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 98.0,
+            "end": 100.0,
+            "text": " on net because i don't remember"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 100.0,
+            "end": 101.0,
+            "text": " to be honest"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 101.0,
+            "end": 102.0,
+            "text": " i want to see"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 102.0,
+            "end": 104.0,
+            "text": " ordered list and unordered list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 104.0,
+            "end": 106.0,
+            "text": " how to change 1,2,3,4,5,6"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 106.0,
+            "end": 108.0,
+            "text": " and all these things"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 109.0,
+            "end": 111.0,
+            "text": " so here i am seeing"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 111.0,
+            "end": 113.0,
+            "text": " i think it is type attribute"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 113.0,
+            "end": 114.0,
+            "text": " here it is written"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 114.0,
+            "end": 116.0,
+            "text": " user type attribute to customize"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 116.0,
+            "end": 118.0,
+            "text": " type is equal to"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 118.0,
+            "end": 119.0,
+            "text": " if you write"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 119.0,
+            "end": 121.0,
+            "text": " type is equal to 1"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 121.0,
+            "end": 123.0,
+            "text": " and type is equal to"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 123.0,
+            "end": 124.0,
+            "text": " i will show you"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 124.0,
+            "end": 125.0,
+            "text": " in ordered list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 125.0,
+            "end": 127.0,
+            "text": " type is equal to"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 127.0,
+            "end": 130.0,
+            "text": " 1, a, i and all these things"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 130.0,
+            "end": 131.0,
+            "text": " and i will show you"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 131.0,
+            "end": 132.0,
+            "text": " what all these things do"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 132.0,
+            "end": 134.0,
+            "text": " if i write 1"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 134.0,
+            "end": 136.0,
+            "text": " it will come in roman"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 136.0,
+            "end": 137.0,
+            "text": " if i write i"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 137.0,
+            "end": 139.0,
+            "text": " it will come in roman"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 139.0,
+            "end": 141.0,
+            "text": " if i write a"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 141.0,
+            "end": 143.0,
+            "text": " it will come in abcd"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 143.0,
+            "end": 144.0,
+            "text": " and if i write a"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 144.0,
+            "end": 146.0,
+            "text": " it will come in abcd"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 146.0,
+            "end": 148.0,
+            "text": " and vs code is telling you"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 148.0,
+            "end": 150.0,
+            "text": " what all options you can use"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 150.0,
+            "end": 152.0,
+            "text": " like you wrote type is equal to"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 152.0,
+            "end": 154.0,
+            "text": " and you opened it"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 154.0,
+            "end": 156.0,
+            "text": " it started telling me"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 156.0,
+            "end": 158.0,
+            "text": " to choose one option"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 158.0,
+            "end": 160.0,
+            "text": " from these 5"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 160.0,
+            "end": 161.0,
+            "text": " good"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 161.0,
+            "end": 162.0,
+            "text": " and here also"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 162.0,
+            "end": 164.0,
+            "text": " if i write type is equal to"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 164.0,
+            "end": 166.0,
+            "text": " and do like this"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 166.0,
+            "end": 168.0,
+            "text": " so here i am not seeing any option"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 168.0,
+            "end": 169.0,
+            "text": " so i will do one thing"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 169.0,
+            "end": 171.0,
+            "text": " i will see ul attributes"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 171.0,
+            "end": 173.0,
+            "text": " so i will write ul attributes"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 173.0,
+            "end": 175.0,
+            "text": " and here i will get"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 175.0,
+            "end": 177.0,
+            "text": " some reference"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 177.0,
+            "end": 179.0,
+            "text": " and ul also have attributes"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 179.0,
+            "end": 181.0,
+            "text": " type is disk, square and circle"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 181.0,
+            "end": 182.0,
+            "text": " so on internet"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 182.0,
+            "end": 183.0,
+            "text": " you will get any website"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 183.0,
+            "end": 185.0,
+            "text": " where you will get reference"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 185.0,
+            "end": 186.0,
+            "text": " and don't think like this"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 186.0,
+            "end": 187.0,
+            "text": " that you need retina"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 187.0,
+            "end": 189.0,
+            "text": " disk, square and circle"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 189.0,
+            "end": 191.0,
+            "text": " so i did disk"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 191.0,
+            "end": 193.0,
+            "text": " so let me see how it looks"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 193.0,
+            "end": 195.0,
+            "text": " so i did disk"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 195.0,
+            "end": 197.0,
+            "text": " so it looks like this"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 197.0,
+            "end": 199.0,
+            "text": " if i do square"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 199.0,
+            "end": 201.0,
+            "text": " so it looks like this"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 201.0,
+            "end": 203.0,
+            "text": " and circle"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 205.0,
+            "end": 206.0,
+            "text": " if i do circle"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 206.0,
+            "end": 208.0,
+            "text": " so it looks like hollow circle"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 208.0,
+            "end": 209.0,
+            "text": " so disk means"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 209.0,
+            "end": 210.0,
+            "text": " full circle"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 210.0,
+            "end": 212.0,
+            "text": " and circle means ring"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 212.0,
+            "end": 214.0,
+            "text": " so hollow is our ring"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 214.0,
+            "end": 216.0,
+            "text": " so here you can see"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 216.0,
+            "end": 218.0,
+            "text": " how we used ul and ol"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 218.0,
+            "end": 220.0,
+            "text": " with that"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 220.0,
+            "end": 222.0,
+            "text": " you can nest list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 223.0,
+            "end": 225.0,
+            "text": " it's not like"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 225.0,
+            "end": 227.0,
+            "text": " you can't nest list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 227.0,
+            "end": 229.0,
+            "text": " in li"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 229.0,
+            "end": 230.0,
+            "text": " as a list item"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 230.0,
+            "end": 231.0,
+            "text": " we can nest list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 231.0,
+            "end": 233.0,
+            "text": " and here"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 233.0,
+            "end": 235.0,
+            "text": " we can write another one"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 236.0,
+            "end": 237.0,
+            "text": " ok"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 237.0,
+            "end": 239.0,
+            "text": " we did ctrl s"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 239.0,
+            "end": 241.0,
+            "text": " and"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 241.0,
+            "end": 243.0,
+            "text": " another 2 and another 3"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 243.0,
+            "end": 245.0,
+            "text": " i am just showing you"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 245.0,
+            "end": 246.0,
+            "text": " if you do format document"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 246.0,
+            "end": 247.0,
+            "text": " by right clicking"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 247.0,
+            "end": 249.0,
+            "text": " so it will be set"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 249.0,
+            "end": 251.0,
+            "text": " here see"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 251.0,
+            "end": 253.0,
+            "text": " i have to put list in list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 253.0,
+            "end": 254.0,
+            "text": " i have written it as a list item"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 254.0,
+            "end": 256.0,
+            "text": " if i don't write it as a list item"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 257.0,
+            "end": 259.0,
+            "text": " so how it will look"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 259.0,
+            "end": 261.0,
+            "text": " so it will look like this"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 261.0,
+            "end": 263.0,
+            "text": " list item and list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 263.0,
+            "end": 265.0,
+            "text": " so you can experiment"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 265.0,
+            "end": 267.0,
+            "text": " see how list works"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 267.0,
+            "end": 269.0,
+            "text": " and here we have seen 2 types of list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 269.0,
+            "end": 271.0,
+            "text": " ordered list and unordered list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 271.0,
+            "end": 273.0,
+            "text": " and we have seen nested list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 273.0,
+            "end": 275.0,
+            "text": " i would like you to"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 275.0,
+            "end": 277.0,
+            "text": " nest this ordered list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 277.0,
+            "end": 279.0,
+            "text": " in this"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 279.0,
+            "end": 281.0,
+            "text": " in one by one"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 281.0,
+            "end": 283.0,
+            "text": " so your practice"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 283.0,
+            "end": 285.0,
+            "text": " will be good"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 285.0,
+            "end": 287.0,
+            "text": " with that what i am going to do"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 287.0,
+            "end": 289.0,
+            "text": " i will talk about tables"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 289.0,
+            "end": 291.0,
+            "text": " ok i will talk about tables"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 291.0,
+            "end": 293.0,
+            "text": " and what are tables"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 293.0,
+            "end": 295.0,
+            "text": " table is nothing"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 295.0,
+            "end": 297.0,
+            "text": " if you search table on internet"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 299.0,
+            "end": 301.0,
+            "text": " table what is table"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 301.0,
+            "end": 303.0,
+            "text": " no not this table i write table html"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 303.0,
+            "end": 305.0,
+            "text": " then only it will come"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 305.0,
+            "end": 307.0,
+            "text": " and i want to show you image"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 307.0,
+            "end": 309.0,
+            "text": " and here you can see"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 309.0,
+            "end": 311.0,
+            "text": " data representation is called table"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 311.0,
+            "end": 313.0,
+            "text": " so you know table"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 313.0,
+            "end": 315.0,
+            "text": " ok how table is made"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 315.0,
+            "end": 317.0,
+            "text": " how to make table"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 317.0,
+            "end": 319.0,
+            "text": " i want to see table"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 319.0,
+            "end": 321.0,
+            "text": " so i will put a heading"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 321.0,
+            "end": 323.0,
+            "text": " i will write h3"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 323.0,
+            "end": 325.0,
+            "text": " h1 will be big"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 325.0,
+            "end": 327.0,
+            "text": " table ok"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 327.0,
+            "end": 329.0,
+            "text": " and here i have written html table"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 329.0,
+            "end": 331.0,
+            "text": " after this what i will do"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 331.0,
+            "end": 333.0,
+            "text": " here i will use table tag"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 333.0,
+            "end": 335.0,
+            "text": " inside table"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 335.0,
+            "end": 337.0,
+            "text": " two things will come"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 337.0,
+            "end": 339.0,
+            "text": " one is t head"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 339.0,
+            "end": 341.0,
+            "text": " and other is t body"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 341.0,
+            "end": 343.0,
+            "text": " inside this table body will come"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 343.0,
+            "end": 345.0,
+            "text": " now this thing"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 345.0,
+            "end": 347.0,
+            "text": " i will not say you need to keep"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 347.0,
+            "end": 349.0,
+            "text": " these things will come automatically"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 349.0,
+            "end": 351.0,
+            "text": " like you can make 5-6 tables of html"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 351.0,
+            "end": 353.0,
+            "text": " but for now i will say"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 353.0,
+            "end": 355.0,
+            "text": " you just keep watching it"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 355.0,
+            "end": 357.0,
+            "text": " then we start a row with the help of tr"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 357.0,
+            "end": 359.0,
+            "text": " and if we are inside head then we will write th"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 359.0,
+            "end": 361.0,
+            "text": " here we will write like this"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 361.0,
+            "end": 363.0,
+            "text": " i have written name here"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 363.0,
+            "end": 365.0,
+            "text": " inside one row i will write name"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 365.0,
+            "end": 367.0,
+            "text": " with that"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 367.0,
+            "end": 369.0,
+            "text": " employee id"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 369.0,
+            "end": 371.0,
+            "text": " i will write"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 371.0,
+            "end": 373.0,
+            "text": " and with that"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 373.0,
+            "end": 375.0,
+            "text": " employee role"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 375.0,
+            "end": 377.0,
+            "text": " ok"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 377.0,
+            "end": 379.0,
+            "text": " this is my head"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 379.0,
+            "end": 381.0,
+            "text": " see name employee id"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 381.0,
+            "end": 383.0,
+            "text": " employee role"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 383.0,
+            "end": 385.0,
+            "text": " now i will add data"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 385.0,
+            "end": 387.0,
+            "text": " and to add data i will"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 387.0,
+            "end": 389.0,
+            "text": " make a table row"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 389.0,
+            "end": 391.0,
+            "text": " and i will not write th inside it"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 391.0,
+            "end": 393.0,
+            "text": " i will write"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 393.0,
+            "end": 395.0,
+            "text": " name harry"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 395.0,
+            "end": 397.0,
+            "text": " ok"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 399.0,
+            "end": 401.0,
+            "text": " and here ctrl d"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 401.0,
+            "end": 403.0,
+            "text": " i will replicate it"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 403.0,
+            "end": 405.0,
+            "text": " like this"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 405.0,
+            "end": 407.0,
+            "text": " rohan das"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 409.0,
+            "end": 411.0,
+            "text": " skill f"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 411.0,
+            "end": 413.0,
+            "text": " i have written their name"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 413.0,
+            "end": 415.0,
+            "text": " and now you see here"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 415.0,
+            "end": 417.0,
+            "text": " i don't want to write"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 417.0,
+            "end": 419.0,
+            "text": " like this i have done a mistake"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 419.0,
+            "end": 421.0,
+            "text": " i have made one row"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 421.0,
+            "end": 423.0,
+            "text": " so in one row i will write name"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 423.0,
+            "end": 425.0,
+            "text": " employee id and employee role"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 425.0,
+            "end": 427.0,
+            "text": " now it will come like this"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 427.0,
+            "end": 429.0,
+            "text": " i want"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 429.0,
+            "end": 431.0,
+            "text": " my name to come like this"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 431.0,
+            "end": 433.0,
+            "text": " and after that"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 433.0,
+            "end": 435.0,
+            "text": " i will write"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 435.0,
+            "end": 437.0,
+            "text": " programmer"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 437.0,
+            "end": 439.0,
+            "text": " then i will replicate this row"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 439.0,
+            "end": 441.0,
+            "text": " and here i will write rohan"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 443.0,
+            "end": 445.0,
+            "text": " and then"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 445.0,
+            "end": 447.0,
+            "text": " i will write"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 447.0,
+            "end": 449.0,
+            "text": " shubham"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 449.0,
+            "end": 451.0,
+            "text": " and i will do like this"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 451.0,
+            "end": 453.0,
+            "text": " and shubham is not a programmer"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 453.0,
+            "end": 455.0,
+            "text": " he is an android developer"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 457.0,
+            "end": 459.0,
+            "text": " and"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 459.0,
+            "end": 461.0,
+            "text": " rohan is our html expert"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 461.0,
+            "end": 463.0,
+            "text": " so here i will write"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 463.0,
+            "end": 465.0,
+            "text": " html expert"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 465.0,
+            "end": 467.0,
+            "text": " so rohan das is html expert"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 469.0,
+            "end": 471.0,
+            "text": " if there is any problem in the company"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 471.0,
+            "end": 473.0,
+            "text": " we will go to rohan das"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 473.0,
+            "end": 475.0,
+            "text": " and here i will change the employee id"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 475.0,
+            "end": 477.0,
+            "text": " name employee id"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 477.0,
+            "end": 479.0,
+            "text": " and employee role"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 479.0,
+            "end": 481.0,
+            "text": " now here you can add more columns"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 481.0,
+            "end": 483.0,
+            "text": " to add more columns"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 483.0,
+            "end": 485.0,
+            "text": " add more heading"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 485.0,
+            "end": 487.0,
+            "text": " and data"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 487.0,
+            "end": 489.0,
+            "text": " so one thing you have to remember"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 489.0,
+            "end": 491.0,
+            "text": " i will format the document"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 491.0,
+            "end": 493.0,
+            "text": " one thing you have to remember"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 493.0,
+            "end": 495.0,
+            "text": " table head"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 495.0,
+            "end": 497.0,
+            "text": " table body"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 497.0,
+            "end": 499.0,
+            "text": " table has two things"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 499.0,
+            "end": 501.0,
+            "text": " head and body"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 501.0,
+            "end": 503.0,
+            "text": " what will be inside head"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 503.0,
+            "end": 505.0,
+            "text": " here i have added"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 505.0,
+            "end": 507.0,
+            "text": " a row"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 507.0,
+            "end": 509.0,
+            "text": " name employee id"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 509.0,
+            "end": 511.0,
+            "text": " and my head is finished"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 511.0,
+            "end": 513.0,
+            "text": " now inside body"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 513.0,
+            "end": 515.0,
+            "text": " i have added table content"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 515.0,
+            "end": 517.0,
+            "text": " here i have added"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 517.0,
+            "end": 519.0,
+            "text": " a tr"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 519.0,
+            "end": 521.0,
+            "text": " a row"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 521.0,
+            "end": 523.0,
+            "text": " and inside that row i have added three things"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 523.0,
+            "end": 525.0,
+            "text": " what is row"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 525.0,
+            "end": 527.0,
+            "text": " this is a row"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 527.0,
+            "end": 529.0,
+            "text": " then after adding this row"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 529.0,
+            "end": 531.0,
+            "text": " i have added"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 531.0,
+            "end": 533.0,
+            "text": " more rows"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 533.0,
+            "end": 535.0,
+            "text": " and i will add more rows"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 535.0,
+            "end": 537.0,
+            "text": " to increase tr"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 537.0,
+            "end": 539.0,
+            "text": " and i will finish the table body"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 539.0,
+            "end": 541.0,
+            "text": " and like this my table"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 541.0,
+            "end": 543.0,
+            "text": " will be displayed"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 543.0,
+            "end": 545.0,
+            "text": " so i hope you understood"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 545.0,
+            "end": 547.0,
+            "text": " table and list"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 547.0,
+            "end": 549.0,
+            "text": " and i hope"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 549.0,
+            "end": 551.0,
+            "text": " you are not facing any problem"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 551.0,
+            "end": 553.0,
+            "text": " because these things are very simple"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 553.0,
+            "end": 555.0,
+            "text": " and straightforward"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 555.0,
+            "end": 557.0,
+            "text": " and we will go ahead"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 557.0,
+            "end": 559.0,
+            "text": " many people may be sitting here"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 559.0,
+            "end": 561.0,
+            "text": " but don't worry"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 561.0,
+            "end": 563.0,
+            "text": " i will be giving you tips and tricks"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 563.0,
+            "end": 565.0,
+            "text": " which you may not know"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 565.0,
+            "end": 567.0,
+            "text": " so don't forget to like this video"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 567.0,
+            "end": 569.0,
+            "text": " and if you haven't accessed this playlist"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 569.0,
+            "end": 571.0,
+            "text": " then do access it"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 571.0,
+            "end": 573.0,
+            "text": " i will add more videos in this playlist"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 573.0,
+            "end": 575.0,
+            "text": " and this is it for this video"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 575.0,
+            "end": 577.0,
+            "text": " thank you so much guys"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 577.0,
+            "end": 579.0,
+            "text": " for watching this video"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 579.0,
+            "end": 581.0,
+            "text": " and i will see you next time"
+        },
+        {
+            "number": "2",
+            "title": "HTML Tutorial Lists and Tables  Web Development Tutorials",
+            "start": 581.0,
+            "end": 597.0,
+            "text": " music"
+        }
+    ],
+    "text": " so guys now we will move forward and we will talk about links, list and tables so what i am going to do here i will create a new file tude7.html and let's put a boilerplate very fast and here i will write tables and lists so let's start with list and here i will tell you what is a list first of all i will dispose the port and run the live server and open my file as you can see i will close the old one and here we will talk about list if i write ul here and then i will write li in it and here i will write this is first item of my unordered list and here i will make it 3rd and here i will make it 3rd and here i will replicate it and here i will write ul and here i will write ordered list so according to me there is no need to explain you can understand it yourself so what is ordered list there are two types of list ordered list and unordered list in html ordered list looks like this as you can see numbers are coming 1,2,3 and here in unordered list you can see bullets so if i write ul and ul attributes here on net because i don't remember to be honest i want to see ordered list and unordered list how to change 1,2,3,4,5,6 and all these things so here i am seeing i think it is type attribute here it is written user type attribute to customize type is equal to if you write type is equal to 1 and type is equal to i will show you in ordered list type is equal to 1, a, i and all these things and i will show you what all these things do if i write 1 it will come in roman if i write i it will come in roman if i write a it will come in abcd and if i write a it will come in abcd and vs code is telling you what all options you can use like you wrote type is equal to and you opened it it started telling me to choose one option from these 5 good and here also if i write type is equal to and do like this so here i am not seeing any option so i will do one thing i will see ul attributes so i will write ul attributes and here i will get some reference and ul also have attributes type is disk, square and circle so on internet you will get any website where you will get reference and don't think like this that you need retina disk, square and circle so i did disk so let me see how it looks so i did disk so it looks like this if i do square so it looks like this and circle if i do circle so it looks like hollow circle so disk means full circle and circle means ring so hollow is our ring so here you can see how we used ul and ol with that you can nest list it's not like you can't nest list in li as a list item we can nest list and here we can write another one ok we did ctrl s and another 2 and another 3 i am just showing you if you do format document by right clicking so it will be set here see i have to put list in list i have written it as a list item if i don't write it as a list item so how it will look so it will look like this list item and list so you can experiment see how list works and here we have seen 2 types of list ordered list and unordered list and we have seen nested list i would like you to nest this ordered list in this in one by one so your practice will be good with that what i am going to do i will talk about tables ok i will talk about tables and what are tables table is nothing if you search table on internet table what is table no not this table i write table html then only it will come and i want to show you image and here you can see data representation is called table so you know table ok how table is made how to make table i want to see table so i will put a heading i will write h3 h1 will be big table ok and here i have written html table after this what i will do here i will use table tag inside table two things will come one is t head and other is t body inside this table body will come now this thing i will not say you need to keep these things will come automatically like you can make 5-6 tables of html but for now i will say you just keep watching it then we start a row with the help of tr and if we are inside head then we will write th here we will write like this i have written name here inside one row i will write name with that employee id i will write and with that employee role ok this is my head see name employee id employee role now i will add data and to add data i will make a table row and i will not write th inside it i will write name harry ok and here ctrl d i will replicate it like this rohan das skill f i have written their name and now you see here i don't want to write like this i have done a mistake i have made one row so in one row i will write name employee id and employee role now it will come like this i want my name to come like this and after that i will write programmer then i will replicate this row and here i will write rohan and then i will write shubham and i will do like this and shubham is not a programmer he is an android developer and rohan is our html expert so here i will write html expert so rohan das is html expert if there is any problem in the company we will go to rohan das and here i will change the employee id name employee id and employee role now here you can add more columns to add more columns add more heading and data so one thing you have to remember i will format the document one thing you have to remember table head table body table has two things head and body what will be inside head here i have added a row name employee id and my head is finished now inside body i have added table content here i have added a tr a row and inside that row i have added three things what is row this is a row then after adding this row i have added more rows and i will add more rows to increase tr and i will finish the table body and like this my table will be displayed so i hope you understood table and list and i hope you are not facing any problem because these things are very simple and straightforward and we will go ahead many people may be sitting here but don't worry i will be giving you tips and tricks which you may not know so don't forget to like this video and if you haven't accessed this playlist then do access it i will add more videos in this playlist and this is it for this video thank you so much guys for watching this video and i will see you next time music"
+}

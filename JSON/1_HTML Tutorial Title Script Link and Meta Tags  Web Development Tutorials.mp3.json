@@ -1,0 +1,2111 @@
+{
+    "chunks": [{
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 0.0,
+            "end": 7.16,
+            "text": " so guys in our last video we saw how a basic website structure looks like"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 7.16,
+            "end": 11.56,
+            "text": " and with that I would like you to access this playlist, bookmark and save it"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 11.56,
+            "end": 13.4,
+            "text": " if you haven't done it yet"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 13.4,
+            "end": 15.280000000000001,
+            "text": " what I will do here quickly"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 15.280000000000001,
+            "end": 20.84,
+            "text": " and this is my VS code in which we made a file here harry.html"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 20.84,
+            "end": 23.240000000000002,
+            "text": " I will do one thing here, I will make a new file"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 23.240000000000002,
+            "end": 26.96,
+            "text": " and I will name it tutorial4.html"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 27.84,
+            "end": 32.96,
+            "text": " and after writing tutorial4.html I will use basic abbreviation"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 32.96,
+            "end": 35.44,
+            "text": " what I did is I put an exclamation mark"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 35.44,
+            "end": 38.120000000000005,
+            "text": " and I was given a suggestion here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 38.120000000000005,
+            "end": 41.480000000000004,
+            "text": " I hit enter and see it is complete here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 41.480000000000004,
+            "end": 44.24,
+            "text": " now it is complete here and the topic of this video is"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 44.24,
+            "end": 46.08,
+            "text": " understanding the head of HTML"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 46.08,
+            "end": 49.16,
+            "text": " we understood the basic structure of HTML here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 49.16,
+            "end": 50.32,
+            "text": " now we will come down one by one"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 50.32,
+            "end": 53.760000000000005,
+            "text": " first we will understand what is written inside the head"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 53.76,
+            "end": 59.0,
+            "text": " and then we will slowly dissect what is written inside the body"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 59.0,
+            "end": 64.03999999999999,
+            "text": " here you are seeing that meta charset is equal to utf-8"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 64.03999999999999,
+            "end": 66.12,
+            "text": " so what is this? this is a character set"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 66.12,
+            "end": 68.24,
+            "text": " now what is the work of meta tag?"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 68.24,
+            "end": 72.36,
+            "text": " the work of meta tag is mainly used in SEO"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 72.36,
+            "end": 75.75999999999999,
+            "text": " and SEO means search engine optimization"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 75.75999999999999,
+            "end": 80.47999999999999,
+            "text": " and search engine optimization is the way to increase your web traffic"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 80.48,
+            "end": 85.2,
+            "text": " basically you help Google or Bing"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 85.2,
+            "end": 87.2,
+            "text": " all these search engines"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 87.2,
+            "end": 91.68,
+            "text": " and you tell them how to help them"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 91.68,
+            "end": 93.68,
+            "text": " to show your website"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 93.68,
+            "end": 95.68,
+            "text": " how can you help them? I will tell you"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 95.68,
+            "end": 97.68,
+            "text": " as you can see here, this is the title"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 97.68,
+            "end": 101.68,
+            "text": " and here what is SEO, search engine optimization"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 101.68,
+            "end": 104.48,
+            "text": " I opened it here, if I source it on view page"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 104.48,
+            "end": 106.08000000000001,
+            "text": " then see they have put meta tags"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 106.08000000000001,
+            "end": 108.28,
+            "text": " they have put different types of meta tags"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 108.28,
+            "end": 110.68,
+            "text": " and all these meta tags"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 110.68,
+            "end": 115.28,
+            "text": " somehow they are helping them to rank in the site"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 115.28,
+            "end": 118.68,
+            "text": " now here it is not that just by putting meta tag your site will rank"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 118.68,
+            "end": 121.68,
+            "text": " if your site is not good then it will not rank"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 121.68,
+            "end": 124.68,
+            "text": " but by using all these tags"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 124.68,
+            "end": 129.68,
+            "text": " Google search engines like can display your page well"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 129.68,
+            "end": 131.68,
+            "text": " like this description you can see"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 131.68,
+            "end": 135.08,
+            "text": " you can write this description as a meta description tag"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 135.08,
+            "end": 137.28,
+            "text": " along with that what you can do?"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 137.28,
+            "end": 139.28,
+            "text": " along with that you can see the title"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 139.28,
+            "end": 141.28,
+            "text": " and all these things that are written here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 141.28,
+            "end": 144.28,
+            "text": " or how your link is pasted"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 144.28,
+            "end": 147.28,
+            "text": " like for example"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 147.28,
+            "end": 149.28,
+            "text": " Twitter, Facebook"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 149.28,
+            "end": 151.28,
+            "text": " all these social platforms"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 151.28,
+            "end": 153.28,
+            "text": " how does your link preview look like?"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 153.28,
+            "end": 155.28,
+            "text": " all these things can be fixed with meta tags"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 155.28,
+            "end": 158.28,
+            "text": " at this point we will not see meta tags much"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 158.28,
+            "end": 161.88,
+            "text": " but yes, here the VS code that has been generated for us"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 161.88,
+            "end": 165.28,
+            "text": " I will definitely show you those meta tags"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 165.28,
+            "end": 167.28,
+            "text": " now see here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 167.28,
+            "end": 169.28,
+            "text": " char set is equal to utf-8 means"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 169.28,
+            "end": 171.28,
+            "text": " that the characters will be used in utf-8"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 171.28,
+            "end": 174.28,
+            "text": " see here this attribute declares the page character encoding"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 174.28,
+            "end": 175.28,
+            "text": " it is telling here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 175.28,
+            "end": 178.28,
+            "text": " and it is also saying that authors are encouraged to use utf-8"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 178.28,
+            "end": 181.28,
+            "text": " so here we will just see that"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 181.28,
+            "end": 183.28,
+            "text": " the encoding is our utf-8"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 183.28,
+            "end": 185.28,
+            "text": " we will not go further than this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 185.28,
+            "end": 187.28,
+            "text": " after this the second meta tag"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 187.28,
+            "end": 188.28,
+            "text": " what is this?"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 188.28,
+            "end": 191.28,
+            "text": " it shows us the initial scale is equal to 1.0"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 191.28,
+            "end": 194.28,
+            "text": " and the width is set equal to the device width"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 194.28,
+            "end": 197.28,
+            "text": " so this is to encourage responsive design"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 197.28,
+            "end": 200.28,
+            "text": " so that in phone, laptop"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 200.28,
+            "end": 202.28,
+            "text": " and in different sizes of screen"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 202.28,
+            "end": 204.28,
+            "text": " your page looks good"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 204.28,
+            "end": 206.28,
+            "text": " the tag after this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 206.28,
+            "end": 208.28,
+            "text": " is xUICompatible tag"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 208.28,
+            "end": 211.28,
+            "text": " which is basically for IE users"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 211.28,
+            "end": 213.28,
+            "text": " and when we write here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 213.28,
+            "end": 214.28,
+            "text": " IE is equal to edge"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 214.28,
+            "end": 215.28,
+            "text": " it means that"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 215.28,
+            "end": 218.28,
+            "text": " the highest compatibility mode"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 218.28,
+            "end": 220.28,
+            "text": " you display the content in"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 220.28,
+            "end": 222.28,
+            "text": " again this is for those people who use IE"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 222.28,
+            "end": 224.28,
+            "text": " but at this point I would like to tell you"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 224.28,
+            "end": 226.28,
+            "text": " that the internet explorer"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 226.28,
+            "end": 229.28,
+            "text": " has created a lot of problems for web developers"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 229.28,
+            "end": 230.28,
+            "text": " in the past"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 230.28,
+            "end": 232.28,
+            "text": " and still some people"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 232.28,
+            "end": 234.28,
+            "text": " very few percent"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 234.28,
+            "end": 236.28,
+            "text": " but very few people of the internet explorer"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 236.28,
+            "end": 237.28,
+            "text": " who are old people"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 237.28,
+            "end": 239.28,
+            "text": " who do not update their computers"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 239.28,
+            "end": 241.28,
+            "text": " the aged people"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 241.28,
+            "end": 242.28,
+            "text": " here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 242.28,
+            "end": 244.28,
+            "text": " this tag is for those people"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 244.28,
+            "end": 246.28,
+            "text": " who have written IE is equal to edge"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 246.28,
+            "end": 249.28,
+            "text": " they are still using the internet explorer"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 249.28,
+            "end": 251.28,
+            "text": " so this is the meta tag for them"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 251.28,
+            "end": 254.28,
+            "text": " we will not do much deep dive in this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 254.28,
+            "end": 257.28,
+            "text": " but the one we want to deep dive in"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 257.28,
+            "end": 259.28,
+            "text": " I will tell you one or two tags"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 259.28,
+            "end": 261.28,
+            "text": " and the topic of meta tags"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 261.28,
+            "end": 263.28,
+            "text": " will be a different topic"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 263.28,
+            "end": 264.28,
+            "text": " a very long topic"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 264.28,
+            "end": 266.28,
+            "text": " so I will not talk much about it"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 266.28,
+            "end": 268.28,
+            "text": " now as you write meta"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 268.28,
+            "end": 269.28,
+            "text": " so here it says"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 269.28,
+            "end": 271.28,
+            "text": " Compat, Edge, Redirect"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 271.28,
+            "end": 273.28,
+            "text": " it is giving suggestions"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 273.28,
+            "end": 274.28,
+            "text": " so I will write here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 274.28,
+            "end": 275.28,
+            "text": " what I will write, meta"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 275.28,
+            "end": 276.28,
+            "text": " and then I will write"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 276.28,
+            "end": 278.28,
+            "text": " name is equal to description"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 278.28,
+            "end": 279.28,
+            "text": " and here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 279.28,
+            "end": 281.28,
+            "text": " I will write the description of the site"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 281.28,
+            "end": 283.28,
+            "text": " content is equal to"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 283.28,
+            "end": 285.28,
+            "text": " content is equal to"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 285.28,
+            "end": 287.28,
+            "text": " and I will write this is description"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 287.28,
+            "end": 289.28,
+            "text": " description"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 291.28,
+            "end": 292.28,
+            "text": " I will save it"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 292.28,
+            "end": 293.28,
+            "text": " and along with this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 293.28,
+            "end": 295.28,
+            "text": " we can add keywords"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 295.28,
+            "end": 297.28,
+            "text": " so if you want to"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 297.28,
+            "end": 298.28,
+            "text": " add keywords"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 298.28,
+            "end": 300.28,
+            "text": " you can add like this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 300.28,
+            "end": 302.28,
+            "text": " and here I would like to tell"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 302.28,
+            "end": 304.28,
+            "text": " SEO is a different topic"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 305.28,
+            "end": 306.28,
+            "text": " and here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 306.28,
+            "end": 307.28,
+            "text": " this is HTML"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 307.28,
+            "end": 308.28,
+            "text": " I will write HTML"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 308.28,
+            "end": 310.28,
+            "text": " I will write HTML tutorials"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 310.28,
+            "end": 311.28,
+            "text": " suppose I am making a website"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 311.28,
+            "end": 312.28,
+            "text": " in which I want to publish"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 312.28,
+            "end": 313.28,
+            "text": " HTML tutorials"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 313.28,
+            "end": 314.28,
+            "text": " and"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 314.28,
+            "end": 315.28,
+            "text": " I want that"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 315.28,
+            "end": 317.28,
+            "text": " when people search this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 318.28,
+            "end": 320.28,
+            "text": " then my page will be visible here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 320.28,
+            "end": 321.28,
+            "text": " so here I can add keywords"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 321.28,
+            "end": 322.28,
+            "text": " along with that"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 322.28,
+            "end": 324.28,
+            "text": " I will tell you one last tag"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 324.28,
+            "end": 325.28,
+            "text": " and that is"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 325.28,
+            "end": 326.28,
+            "text": " robots"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 326.28,
+            "end": 328.28,
+            "text": " and it decides here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 328.28,
+            "end": 330.28,
+            "text": " that the search engines"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 330.28,
+            "end": 333.28,
+            "text": " they will index your content"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 333.28,
+            "end": 334.28,
+            "text": " or not"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 334.28,
+            "end": 335.28,
+            "text": " if you will follow"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 335.28,
+            "end": 336.28,
+            "text": " no"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 336.28,
+            "end": 337.28,
+            "text": " then they will not"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 337.28,
+            "end": 338.28,
+            "text": " index your page"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 338.28,
+            "end": 339.28,
+            "text": " nor will they follow"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 339.28,
+            "end": 341.28,
+            "text": " the links inside your page"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 341.28,
+            "end": 342.28,
+            "text": " so you will write this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 342.28,
+            "end": 343.28,
+            "text": " when you want"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 343.28,
+            "end": 344.28,
+            "text": " that your website"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 344.28,
+            "end": 346.28,
+            "text": " should not come in search engines"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 346.28,
+            "end": 347.28,
+            "text": " but we mainly"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 347.28,
+            "end": 349.28,
+            "text": " write index and follow"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 350.28,
+            "end": 351.28,
+            "text": " so here you will write"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 351.28,
+            "end": 352.28,
+            "text": " index and follow"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 352.28,
+            "end": 353.28,
+            "text": " so your website"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 353.28,
+            "end": 354.28,
+            "text": " will be crawled"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 354.28,
+            "end": 355.28,
+            "text": " so here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 355.28,
+            "end": 357.28,
+            "text": " this is the use of meta tags"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 357.28,
+            "end": 358.28,
+            "text": " we will not do"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 358.28,
+            "end": 359.28,
+            "text": " deep dive in this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 360.28,
+            "end": 361.28,
+            "text": " now I would like to come here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 361.28,
+            "end": 362.28,
+            "text": " external"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 362.28,
+            "end": 364.28,
+            "text": " how can we add CSS"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 364.28,
+            "end": 367.28,
+            "text": " so if I write link here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 368.28,
+            "end": 370.28,
+            "text": " and you are seeing link"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 370.28,
+            "end": 371.28,
+            "text": " colon CSS"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 371.28,
+            "end": 373.28,
+            "text": " emmet has given me a suggestion"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 373.28,
+            "end": 374.28,
+            "text": " so I will write link rel"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 374.28,
+            "end": 375.28,
+            "text": " is equal to style sheet"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 375.28,
+            "end": 376.28,
+            "text": " href is equal to"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 376.28,
+            "end": 377.28,
+            "text": " whatever my"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 377.28,
+            "end": 378.28,
+            "text": " style sheet name is"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 378.28,
+            "end": 379.28,
+            "text": " like here I want to include"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 379.28,
+            "end": 380.28,
+            "text": " harry.css"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 380.28,
+            "end": 381.28,
+            "text": " so I can include"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 381.28,
+            "end": 383.28,
+            "text": " harry.css like this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 383.28,
+            "end": 384.28,
+            "text": " so this is the way"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 384.28,
+            "end": 386.28,
+            "text": " to include CSS"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 386.28,
+            "end": 387.28,
+            "text": " so I will write"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 387.28,
+            "end": 389.28,
+            "text": " this is how you include"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 389.28,
+            "end": 390.28,
+            "text": " external"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 390.28,
+            "end": 391.28,
+            "text": " CSS"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 391.28,
+            "end": 392.28,
+            "text": " ok, I will save it"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 392.28,
+            "end": 393.28,
+            "text": " now you guys"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 393.28,
+            "end": 394.28,
+            "text": " don't think"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 394.28,
+            "end": 395.28,
+            "text": " what is this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 395.28,
+            "end": 396.28,
+            "text": " more"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 396.28,
+            "end": 397.28,
+            "text": " just understand"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 397.28,
+            "end": 398.28,
+            "text": " this is a template"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 398.28,
+            "end": 400.28,
+            "text": " here is the file name"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 400.28,
+            "end": 401.28,
+            "text": " that's it"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 401.28,
+            "end": 402.28,
+            "text": " for now just understand this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 402.28,
+            "end": 403.28,
+            "text": " don't understand more"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 403.28,
+            "end": 404.28,
+            "text": " you guys should"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 404.28,
+            "end": 405.28,
+            "text": " have this understanding"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 405.28,
+            "end": 406.28,
+            "text": " that this way you guys"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 406.28,
+            "end": 407.28,
+            "text": " can include external"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 407.28,
+            "end": 408.28,
+            "text": " CSS"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 408.28,
+            "end": 409.28,
+            "text": " like we have"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 409.28,
+            "end": 410.28,
+            "text": " included external"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 410.28,
+            "end": 411.28,
+            "text": " CSS"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 411.28,
+            "end": 412.28,
+            "text": " like we have included"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 412.28,
+            "end": 413.28,
+            "text": " external javascript"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 413.28,
+            "end": 414.28,
+            "text": " can also be included"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 414.28,
+            "end": 415.28,
+            "text": " but there"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 415.28,
+            "end": 417.28,
+            "text": " how you include"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 417.28,
+            "end": 419.28,
+            "text": " external"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 419.28,
+            "end": 420.28,
+            "text": " javascript"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 420.28,
+            "end": 421.28,
+            "text": " ok"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 422.28,
+            "end": 423.28,
+            "text": " so by commenting this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 423.28,
+            "end": 424.28,
+            "text": " what I will do"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 424.28,
+            "end": 425.28,
+            "text": " I will write here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 425.28,
+            "end": 426.28,
+            "text": " script"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 426.28,
+            "end": 428.28,
+            "text": " and script colon src"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 428.28,
+            "end": 429.28,
+            "text": " script colon src"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 429.28,
+            "end": 430.28,
+            "text": " means script source"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 430.28,
+            "end": 431.28,
+            "text": " is equal to"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 431.28,
+            "end": 432.28,
+            "text": " harry.js"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 432.28,
+            "end": 433.28,
+            "text": " and here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 433.28,
+            "end": 434.28,
+            "text": " what I have done"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 434.28,
+            "end": 435.28,
+            "text": " this is my"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 435.28,
+            "end": 436.28,
+            "text": " harry.js script"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 436.28,
+            "end": 437.28,
+            "text": " I have included this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 437.28,
+            "end": 438.28,
+            "text": " so here"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 438.28,
+            "end": 439.28,
+            "text": " our head tag"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 439.28,
+            "end": 440.28,
+            "text": " works like this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 440.28,
+            "end": 441.28,
+            "text": " how head tag"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 441.28,
+            "end": 442.28,
+            "text": " works"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 442.28,
+            "end": 443.28,
+            "text": " what do we put"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 443.28,
+            "end": 444.28,
+            "text": " in it"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 444.28,
+            "end": 445.28,
+            "text": " what is the meaning"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 445.28,
+            "end": 446.28,
+            "text": " of what you are"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 446.28,
+            "end": 447.28,
+            "text": " getting it"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 447.28,
+            "end": 448.28,
+            "text": " now we have understood"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 448.28,
+            "end": 449.28,
+            "text": " everything from top to bottom"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 449.28,
+            "end": 450.28,
+            "text": " and in the coming"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 450.28,
+            "end": 451.28,
+            "text": " videos we will focus"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 451.28,
+            "end": 452.28,
+            "text": " on body"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 452.28,
+            "end": 453.28,
+            "text": " the tags in the body"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 453.28,
+            "end": 454.28,
+            "text": " which we use"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 454.28,
+            "end": 455.28,
+            "text": " to write content"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 455.28,
+            "end": 456.28,
+            "text": " we will see"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 456.28,
+            "end": 457.28,
+            "text": " what are headings"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 457.28,
+            "end": 458.28,
+            "text": " what are paragraphs"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 458.28,
+            "end": 459.28,
+            "text": " how to do bold italic"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 459.28,
+            "end": 460.28,
+            "text": " underline"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 460.28,
+            "end": 461.28,
+            "text": " there are many aspects"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 461.28,
+            "end": 462.28,
+            "text": " of html"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 462.28,
+            "end": 463.28,
+            "text": " I will tell you"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 463.28,
+            "end": 464.28,
+            "text": " in this video"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 464.28,
+            "end": 465.28,
+            "text": " I will tell you"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 465.28,
+            "end": 466.28,
+            "text": " in this video series"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 466.28,
+            "end": 467.28,
+            "text": " sorry I will tell you"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 467.28,
+            "end": 468.28,
+            "text": " all these things"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 468.28,
+            "end": 469.28,
+            "text": " we will finish"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 469.28,
+            "end": 470.28,
+            "text": " html quickly"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 470.28,
+            "end": 471.28,
+            "text": " and complete the"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 471.28,
+            "end": 472.28,
+            "text": " next aspects"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 472.28,
+            "end": 473.28,
+            "text": " because web development"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 473.28,
+            "end": 474.28,
+            "text": " in that"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 474.28,
+            "end": 475.28,
+            "text": " designing is a"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 475.28,
+            "end": 476.28,
+            "text": " very important"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 476.28,
+            "end": 477.28,
+            "text": " aspect"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 477.28,
+            "end": 478.28,
+            "text": " and html is"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 478.28,
+            "end": 479.28,
+            "text": " the easiest part"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 479.28,
+            "end": 480.28,
+            "text": " nothing is easy"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 480.28,
+            "end": 481.28,
+            "text": " for now"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 481.28,
+            "end": 482.28,
+            "text": " so in the"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 482.28,
+            "end": 483.28,
+            "text": " coming time"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 483.28,
+            "end": 484.28,
+            "text": " we will go"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 484.28,
+            "end": 485.28,
+            "text": " a little advance"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 485.28,
+            "end": 486.28,
+            "text": " and see how"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 486.28,
+            "end": 487.28,
+            "text": " to do things"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 487.28,
+            "end": 488.28,
+            "text": " if you have not"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 488.28,
+            "end": 489.28,
+            "text": " accessed this"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 489.28,
+            "end": 490.28,
+            "text": " web development"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 490.28,
+            "end": 491.28,
+            "text": " playlist yet"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 491.28,
+            "end": 492.28,
+            "text": " then do"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 492.28,
+            "end": 493.28,
+            "text": " access it"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 493.28,
+            "end": 494.28,
+            "text": " go to the channel"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 494.28,
+            "end": 495.28,
+            "text": " in the playlist"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 495.28,
+            "end": 496.28,
+            "text": " section"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 496.28,
+            "end": 497.28,
+            "text": " I will put"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 497.28,
+            "end": 498.28,
+            "text": " the link in the"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 498.28,
+            "end": 499.28,
+            "text": " description"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 499.28,
+            "end": 500.28,
+            "text": " but in case"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 500.28,
+            "end": 501.28,
+            "text": " you do not get"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 501.28,
+            "end": 502.28,
+            "text": " it, you can"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 502.28,
+            "end": 503.28,
+            "text": " open the channel"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 503.28,
+            "end": 504.28,
+            "text": " and go to the"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 504.28,
+            "end": 505.28,
+            "text": " playlist section"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 505.28,
+            "end": 506.28,
+            "text": " along with that"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 506.28,
+            "end": 507.28,
+            "text": " if you like"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 507.28,
+            "end": 508.28,
+            "text": " this video"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 508.28,
+            "end": 509.28,
+            "text": " then do"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 509.28,
+            "end": 510.28,
+            "text": " like this video"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 510.28,
+            "end": 511.28,
+            "text": " and I will"
+        },
+        {
+            "number": "1",
+            "title": "HTML Tutorial Title Script Link and Meta Tags  Web Development Tutorials",
+            "start": 511.28,
+            "end": 512.28,
+            "text": " see you next time"
+        }
+    ],
+    "text": " so guys in our last video we saw how a basic website structure looks like and with that I would like you to access this playlist, bookmark and save it if you haven't done it yet what I will do here quickly and this is my VS code in which we made a file here harry.html I will do one thing here, I will make a new file and I will name it tutorial4.html and after writing tutorial4.html I will use basic abbreviation what I did is I put an exclamation mark and I was given a suggestion here I hit enter and see it is complete here now it is complete here and the topic of this video is understanding the head of HTML we understood the basic structure of HTML here now we will come down one by one first we will understand what is written inside the head and then we will slowly dissect what is written inside the body here you are seeing that meta charset is equal to utf-8 so what is this? this is a character set now what is the work of meta tag? the work of meta tag is mainly used in SEO and SEO means search engine optimization and search engine optimization is the way to increase your web traffic basically you help Google or Bing all these search engines and you tell them how to help them to show your website how can you help them? I will tell you as you can see here, this is the title and here what is SEO, search engine optimization I opened it here, if I source it on view page then see they have put meta tags they have put different types of meta tags and all these meta tags somehow they are helping them to rank in the site now here it is not that just by putting meta tag your site will rank if your site is not good then it will not rank but by using all these tags Google search engines like can display your page well like this description you can see you can write this description as a meta description tag along with that what you can do? along with that you can see the title and all these things that are written here or how your link is pasted like for example Twitter, Facebook all these social platforms how does your link preview look like? all these things can be fixed with meta tags at this point we will not see meta tags much but yes, here the VS code that has been generated for us I will definitely show you those meta tags now see here char set is equal to utf-8 means that the characters will be used in utf-8 see here this attribute declares the page character encoding it is telling here and it is also saying that authors are encouraged to use utf-8 so here we will just see that the encoding is our utf-8 we will not go further than this after this the second meta tag what is this? it shows us the initial scale is equal to 1.0 and the width is set equal to the device width so this is to encourage responsive design so that in phone, laptop and in different sizes of screen your page looks good the tag after this is xUICompatible tag which is basically for IE users and when we write here IE is equal to edge it means that the highest compatibility mode you display the content in again this is for those people who use IE but at this point I would like to tell you that the internet explorer has created a lot of problems for web developers in the past and still some people very few percent but very few people of the internet explorer who are old people who do not update their computers the aged people here this tag is for those people who have written IE is equal to edge they are still using the internet explorer so this is the meta tag for them we will not do much deep dive in this but the one we want to deep dive in I will tell you one or two tags and the topic of meta tags will be a different topic a very long topic so I will not talk much about it now as you write meta so here it says Compat, Edge, Redirect it is giving suggestions so I will write here what I will write, meta and then I will write name is equal to description and here I will write the description of the site content is equal to content is equal to and I will write this is description description I will save it and along with this we can add keywords so if you want to add keywords you can add like this and here I would like to tell SEO is a different topic and here this is HTML I will write HTML I will write HTML tutorials suppose I am making a website in which I want to publish HTML tutorials and I want that when people search this then my page will be visible here so here I can add keywords along with that I will tell you one last tag and that is robots and it decides here that the search engines they will index your content or not if you will follow no then they will not index your page nor will they follow the links inside your page so you will write this when you want that your website should not come in search engines but we mainly write index and follow so here you will write index and follow so your website will be crawled so here this is the use of meta tags we will not do deep dive in this now I would like to come here external how can we add CSS so if I write link here and you are seeing link colon CSS emmet has given me a suggestion so I will write link rel is equal to style sheet href is equal to whatever my style sheet name is like here I want to include harry.css so I can include harry.css like this so this is the way to include CSS so I will write this is how you include external CSS ok, I will save it now you guys don't think what is this more just understand this is a template here is the file name that's it for now just understand this don't understand more you guys should have this understanding that this way you guys can include external CSS like we have included external CSS like we have included external javascript can also be included but there how you include external javascript ok so by commenting this what I will do I will write here script and script colon src script colon src means script source is equal to harry.js and here what I have done this is my harry.js script I have included this so here our head tag works like this how head tag works what do we put in it what is the meaning of what you are getting it now we have understood everything from top to bottom and in the coming videos we will focus on body the tags in the body which we use to write content we will see what are headings what are paragraphs how to do bold italic underline there are many aspects of html I will tell you in this video I will tell you in this video series sorry I will tell you all these things we will finish html quickly and complete the next aspects because web development in that designing is a very important aspect and html is the easiest part nothing is easy for now so in the coming time we will go a little advance and see how to do things if you have not accessed this web development playlist yet then do access it go to the channel in the playlist section I will put the link in the description but in case you do not get it, you can open the channel and go to the playlist section along with that if you like this video then do like this video and I will see you next time"
+}
